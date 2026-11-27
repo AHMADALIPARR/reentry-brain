@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:audit="https://example.org/reentry-audit#"
+   xmlns:prov="http://www.w3.org/ns/prov#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#OJP2009">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Source"/>
+    <rdfs:seeAlso rdf:resource="https://www.ojp.gov/library/publications/back-track-problem-solving-reentry-court"/>
+    <audit:sourceKind>Federal program description; repeats program-reported outcomes</audit:sourceKind>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#metric-001">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Metric"/>
+    <rdfs:label>Reoffending rate</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#Essay2015">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Source"/>
+    <rdfs:seeAlso rdf:resource="https://www.brennancenter.org/our-work/analysis-opinion/shut-revolving-door-prison"/>
+    <audit:sourceKind>Harris authored essay</audit:sourceKind>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#KH-006">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#ProgramDescription"/>
+    <audit:speaker rdf:resource="https://example.org/reentry-audit#Harris"/>
+    <audit:aboutProgram rdf:resource="https://example.org/reentry-audit#BOT_LA"/>
+    <prov:wasDerivedFrom rdf:resource="https://example.org/reentry-audit#Essay2015"/>
+    <audit:year rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">2015</audit:year>
+    <audit:summary>Back on Track LA provided transitional housing for up to 120 days.</audit:summary>
+    <audit:population rdf:resource="https://example.org/reentry-audit#population-006"/>
+    <audit:metric rdf:resource="https://example.org/reentry-audit#metric-006"/>
+    <audit:assessment rdf:resource="https://example.org/reentry-audit#assessment-006"/>
+    <audit:reportedValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">120</audit:reportedValue>
+    <audit:units>days</audit:units>
+    <audit:qualifier>maximum</audit:qualifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#KH-002">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#EmpiricalClaim"/>
+    <audit:speaker rdf:resource="https://example.org/reentry-audit#Harris"/>
+    <audit:aboutProgram rdf:resource="https://example.org/reentry-audit#BOT_SF"/>
+    <prov:wasDerivedFrom rdf:resource="https://example.org/reentry-audit#Essay2007"/>
+    <audit:year rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">2007</audit:year>
+    <audit:summary>Program cost was $5,000 per participant versus $35,000 per year for incarceration.</audit:summary>
+    <audit:population rdf:resource="https://example.org/reentry-audit#population-002"/>
+    <audit:metric rdf:resource="https://example.org/reentry-audit#metric-002"/>
+    <audit:assessment rdf:resource="https://example.org/reentry-audit#assessment-002"/>
+    <audit:reportedValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5000</audit:reportedValue>
+    <audit:comparatorValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">35000</audit:comparatorValue>
+    <audit:units>USD</audit:units>
+    <audit:qualifier>program participant vs annual incarceration</audit:qualifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#assessment-005">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Assessment"/>
+    <audit:status rdf:resource="https://example.org/reentry-audit#OutcomeEvidenceNeeded"/>
+    <audit:question>Identify dated datasets, coverage, reporting frequency and missingness.</audit:question>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#population-003">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Population"/>
+    <rdfs:label>Participants and nonparticipants as described by speaker</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#assessment-003">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Assessment"/>
+    <audit:status rdf:resource="https://example.org/reentry-audit#MethodologyUnresolved"/>
+    <audit:question>Determine whether participants means graduates and obtain comparison selection method.</audit:question>
+    <audit:evidence rdf:resource="https://example.org/reentry-audit#evidence-003"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#KH-004">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#EmpiricalClaim"/>
+    <audit:speaker rdf:resource="https://example.org/reentry-audit#Harris"/>
+    <audit:aboutProgram rdf:resource="https://example.org/reentry-audit#BOT_SF"/>
+    <prov:wasDerivedFrom rdf:resource="https://example.org/reentry-audit#Essay2015"/>
+    <audit:year rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">2015</audit:year>
+    <audit:summary>Program expanded the local labor force and tax base.</audit:summary>
+    <audit:population rdf:resource="https://example.org/reentry-audit#population-004"/>
+    <audit:metric rdf:resource="https://example.org/reentry-audit#metric-004"/>
+    <audit:assessment rdf:resource="https://example.org/reentry-audit#assessment-004"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#population-001">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Population"/>
+    <rdfs:label>SF program graduates</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#KH-003">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#EmpiricalClaim"/>
+    <audit:speaker rdf:resource="https://example.org/reentry-audit#Harris"/>
+    <audit:aboutProgram rdf:resource="https://example.org/reentry-audit#BOT_SF"/>
+    <prov:wasDerivedFrom rdf:resource="https://example.org/reentry-audit#Essay2015"/>
+    <audit:year rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">2015</audit:year>
+    <audit:summary>Reported reoffending was 10% for participants and 54% for comparable nonparticipants.</audit:summary>
+    <audit:population rdf:resource="https://example.org/reentry-audit#population-003"/>
+    <audit:metric rdf:resource="https://example.org/reentry-audit#metric-003"/>
+    <audit:assessment rdf:resource="https://example.org/reentry-audit#assessment-003"/>
+    <audit:reportedValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</audit:reportedValue>
+    <audit:comparatorValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">54</audit:comparatorValue>
+    <audit:units>percent</audit:units>
+    <audit:qualifier>reported comparison</audit:qualifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#population-007">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Population"/>
+    <rdfs:label>Formerly incarcerated people</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#Harris">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Person"/>
+    <rdfs:label>Kamala Harris</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#evidence-003">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Evidence"/>
+    <audit:source rdf:resource="https://example.org/reentry-audit#OJP2009"/>
+    <audit:finding>Federal fact sheet specifies graduates, not all enrollees; preliminary selection and graduation requirements may affect comparability.</audit:finding>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#Assessment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#metric-003">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Metric"/>
+    <rdfs:label>Reoffending rate</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#KH-001">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#EmpiricalClaim"/>
+    <audit:speaker rdf:resource="https://example.org/reentry-audit#Harris"/>
+    <audit:aboutProgram rdf:resource="https://example.org/reentry-audit#BOT_SF"/>
+    <prov:wasDerivedFrom rdf:resource="https://example.org/reentry-audit#Essay2007"/>
+    <audit:year rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">2007</audit:year>
+    <audit:summary>Back on Track graduates had a reoffending rate below 10%.</audit:summary>
+    <audit:population rdf:resource="https://example.org/reentry-audit#population-001"/>
+    <audit:metric rdf:resource="https://example.org/reentry-audit#metric-001"/>
+    <audit:assessment rdf:resource="https://example.org/reentry-audit#assessment-001"/>
+    <audit:reportedValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</audit:reportedValue>
+    <audit:units>percent</audit:units>
+    <audit:qualifier>less than</audit:qualifier>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#evidence-006">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Evidence"/>
+    <audit:source rdf:resource="https://example.org/reentry-audit#CA2015"/>
+    <audit:finding>State announcement describes the housing provision; actual housing outcomes not established.</audit:finding>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#KH-008">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#PolicyCommitment"/>
+    <audit:speaker rdf:resource="https://example.org/reentry-audit#Harris"/>
+    <audit:aboutProgram rdf:resource="https://example.org/reentry-audit#FederalPlan2019"/>
+    <prov:wasDerivedFrom rdf:resource="https://example.org/reentry-audit#Plan2019"/>
+    <audit:year rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">2019</audit:year>
+    <audit:summary>Proposed prioritizing enforcement of protections against discrimination based on prior convictions.</audit:summary>
+    <audit:population rdf:resource="https://example.org/reentry-audit#population-008"/>
+    <audit:metric rdf:resource="https://example.org/reentry-audit#metric-008"/>
+    <audit:assessment rdf:resource="https://example.org/reentry-audit#assessment-008"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#ProposalDocumented">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#evidence-001">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Evidence"/>
+    <audit:source rdf:resource="https://example.org/reentry-audit#OJP2009"/>
+    <audit:finding>Federal fact sheet repeats the program-reported graduate rate; not independent causal evidence.</audit:finding>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#assessment-001">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Assessment"/>
+    <audit:status rdf:resource="https://example.org/reentry-audit#ReportedNotIndependentlyVerified"/>
+    <audit:question>Obtain all-enrollee outcomes, endpoint definition and follow-up.</audit:question>
+    <audit:evidence rdf:resource="https://example.org/reentry-audit#evidence-001"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#Essay2007">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Source"/>
+    <rdfs:seeAlso rdf:resource="https://sfbgarchive.48hills.org/sfbgarchive/2007/11/07/public-safety-back-track/"/>
+    <audit:sourceKind>Harris op-ed</audit:sourceKind>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#KH-007">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#PolicyCommitment"/>
+    <audit:speaker rdf:resource="https://example.org/reentry-audit#Harris"/>
+    <audit:aboutProgram rdf:resource="https://example.org/reentry-audit#FederalPlan2019"/>
+    <prov:wasDerivedFrom rdf:resource="https://example.org/reentry-audit#Plan2019"/>
+    <audit:year rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">2019</audit:year>
+    <audit:summary>Proposed removal of federal restrictions on housing, education and professional licensing for formerly incarcerated individuals.</audit:summary>
+    <audit:population rdf:resource="https://example.org/reentry-audit#population-007"/>
+    <audit:metric rdf:resource="https://example.org/reentry-audit#metric-007"/>
+    <audit:assessment rdf:resource="https://example.org/reentry-audit#assessment-007"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#ProgramDescription">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/reentry-audit#Claim"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#Plan2019">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Source"/>
+    <rdfs:seeAlso rdf:resource="https://kamalaharris.medium.com/kamalas-plan-to-transform-the-criminal-justice-system-and-re-envision-public-safety-in-america-f83a3d739bae"/>
+    <audit:sourceKind>Campaign platform</audit:sourceKind>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#assessment-006">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Assessment"/>
+    <audit:status rdf:resource="https://example.org/reentry-audit#ProgramDesignDocumented"/>
+    <audit:question>Verify actual placements, durations and permanent housing after exit.</audit:question>
+    <audit:evidence rdf:resource="https://example.org/reentry-audit#evidence-006"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#reportedValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#EmpiricalClaim">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/reentry-audit#Claim"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#speaker">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#KH-005">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#EmpiricalClaim"/>
+    <audit:speaker rdf:resource="https://example.org/reentry-audit#Harris"/>
+    <audit:aboutProgram rdf:resource="https://example.org/reentry-audit#CA_Tracking"/>
+    <prov:wasDerivedFrom rdf:resource="https://example.org/reentry-audit#Essay2015"/>
+    <audit:year rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">2015</audit:year>
+    <audit:summary>California tracked recidivism, educational attainment and employment outcomes.</audit:summary>
+    <audit:population rdf:resource="https://example.org/reentry-audit#population-005"/>
+    <audit:metric rdf:resource="https://example.org/reentry-audit#metric-005"/>
+    <audit:assessment rdf:resource="https://example.org/reentry-audit#assessment-005"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#assessment-004">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Assessment"/>
+    <audit:status rdf:resource="https://example.org/reentry-audit#OutcomeEvidenceNeeded"/>
+    <audit:question>Obtain longitudinal wage, employment and tax data with baseline.</audit:question>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#assessment-007">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Assessment"/>
+    <audit:status rdf:resource="https://example.org/reentry-audit#ProposalDocumented"/>
+    <audit:question>Trace proposed laws, enactment, effective dates and implementation.</audit:question>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#Population">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#assessment-008">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Assessment"/>
+    <audit:status rdf:resource="https://example.org/reentry-audit#ProposalDocumented"/>
+    <audit:question>Trace agency authority, enforcement actions and outcomes.</audit:question>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#population">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#metric-002">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Metric"/>
+    <rdfs:label>Cost</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#metric-007">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Metric"/>
+    <rdfs:label>Legal eligibility</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#metric-004">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Metric"/>
+    <rdfs:label>Economic outcome</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#metric-006">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Metric"/>
+    <rdfs:label>Housing service duration</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#Ontology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:comment>Initial source-backed corpus; not exhaustive. Statements are represented as claims, not asserted as true world facts.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#finding">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#population-006">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Population"/>
+    <rdfs:label>LA program participants</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#status">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#Source">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#metric-008">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Metric"/>
+    <rdfs:label>Antidiscrimination enforcement</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#OutcomeEvidenceNeeded">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#qualifier">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#source">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#metric">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#population-008">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Population"/>
+    <rdfs:label>People with prior convictions</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#Program">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#population-002">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Population"/>
+    <rdfs:label>SF participants and incarcerated comparison population</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#assessment-002">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Assessment"/>
+    <audit:status rdf:resource="https://example.org/reentry-audit#MethodologyUnresolved"/>
+    <audit:question>Compare full costs over the same time horizon, including noncompletion.</audit:question>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#ReportedNotIndependentlyVerified">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#metric-005">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Metric"/>
+    <rdfs:label>Outcome tracking</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#PolicyCommitment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/reentry-audit#Claim"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#MethodologyUnresolved">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#BOT_LA">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Program"/>
+    <rdfs:label>Back on Track Los Angeles</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#CA2015">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Source"/>
+    <rdfs:seeAlso rdf:resource="https://oag.ca.gov/news/press-releases/attorney-general-kamala-d-harris-la-county-officials-launch-los-angeles"/>
+    <audit:sourceKind>State program announcement</audit:sourceKind>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#comparatorValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#Claim">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#population-004">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Population"/>
+    <rdfs:label>Local labor force and tax base</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#aboutProgram">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#summary">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#FederalPlan2019">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Program"/>
+    <rdfs:label>2019 federal criminal justice plan</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#population-005">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Population"/>
+    <rdfs:label>California programs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#evidence">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#question">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#sourceKind">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#assessment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#units">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#CA_Tracking">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Program"/>
+    <rdfs:label>California outcome tracking</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#Metric">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#year">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#ProgramDesignDocumented">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#Person">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#Evidence">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/reentry-audit#BOT_SF">
+    <rdf:type rdf:resource="https://example.org/reentry-audit#Program"/>
+    <rdfs:label>Back on Track San Francisco</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

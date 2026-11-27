@@ -1,0 +1,302 @@
+@prefix audit: <https://example.org/reentry-audit#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+audit:KH-001 a audit:EmpiricalClaim ;
+    prov:wasDerivedFrom audit:Essay2007 ;
+    audit:aboutProgram audit:BOT_SF ;
+    audit:assessment audit:assessment-001 ;
+    audit:metric audit:metric-001 ;
+    audit:population audit:population-001 ;
+    audit:qualifier "less than" ;
+    audit:reportedValue 10 ;
+    audit:speaker audit:Harris ;
+    audit:summary "Back on Track graduates had a reoffending rate below 10%." ;
+    audit:units "percent" ;
+    audit:year "2007"^^xsd:gYear .
+
+audit:KH-002 a audit:EmpiricalClaim ;
+    prov:wasDerivedFrom audit:Essay2007 ;
+    audit:aboutProgram audit:BOT_SF ;
+    audit:assessment audit:assessment-002 ;
+    audit:comparatorValue 35000 ;
+    audit:metric audit:metric-002 ;
+    audit:population audit:population-002 ;
+    audit:qualifier "program participant vs annual incarceration" ;
+    audit:reportedValue 5000 ;
+    audit:speaker audit:Harris ;
+    audit:summary "Program cost was $5,000 per participant versus $35,000 per year for incarceration." ;
+    audit:units "USD" ;
+    audit:year "2007"^^xsd:gYear .
+
+audit:KH-003 a audit:EmpiricalClaim ;
+    prov:wasDerivedFrom audit:Essay2015 ;
+    audit:aboutProgram audit:BOT_SF ;
+    audit:assessment audit:assessment-003 ;
+    audit:comparatorValue 54 ;
+    audit:metric audit:metric-003 ;
+    audit:population audit:population-003 ;
+    audit:qualifier "reported comparison" ;
+    audit:reportedValue 10 ;
+    audit:speaker audit:Harris ;
+    audit:summary "Reported reoffending was 10% for participants and 54% for comparable nonparticipants." ;
+    audit:units "percent" ;
+    audit:year "2015"^^xsd:gYear .
+
+audit:KH-004 a audit:EmpiricalClaim ;
+    prov:wasDerivedFrom audit:Essay2015 ;
+    audit:aboutProgram audit:BOT_SF ;
+    audit:assessment audit:assessment-004 ;
+    audit:metric audit:metric-004 ;
+    audit:population audit:population-004 ;
+    audit:speaker audit:Harris ;
+    audit:summary "Program expanded the local labor force and tax base." ;
+    audit:year "2015"^^xsd:gYear .
+
+audit:KH-005 a audit:EmpiricalClaim ;
+    prov:wasDerivedFrom audit:Essay2015 ;
+    audit:aboutProgram audit:CA_Tracking ;
+    audit:assessment audit:assessment-005 ;
+    audit:metric audit:metric-005 ;
+    audit:population audit:population-005 ;
+    audit:speaker audit:Harris ;
+    audit:summary "California tracked recidivism, educational attainment and employment outcomes." ;
+    audit:year "2015"^^xsd:gYear .
+
+audit:KH-006 a audit:ProgramDescription ;
+    prov:wasDerivedFrom audit:Essay2015 ;
+    audit:aboutProgram audit:BOT_LA ;
+    audit:assessment audit:assessment-006 ;
+    audit:metric audit:metric-006 ;
+    audit:population audit:population-006 ;
+    audit:qualifier "maximum" ;
+    audit:reportedValue 120 ;
+    audit:speaker audit:Harris ;
+    audit:summary "Back on Track LA provided transitional housing for up to 120 days." ;
+    audit:units "days" ;
+    audit:year "2015"^^xsd:gYear .
+
+audit:KH-007 a audit:PolicyCommitment ;
+    prov:wasDerivedFrom audit:Plan2019 ;
+    audit:aboutProgram audit:FederalPlan2019 ;
+    audit:assessment audit:assessment-007 ;
+    audit:metric audit:metric-007 ;
+    audit:population audit:population-007 ;
+    audit:speaker audit:Harris ;
+    audit:summary "Proposed removal of federal restrictions on housing, education and professional licensing for formerly incarcerated individuals." ;
+    audit:year "2019"^^xsd:gYear .
+
+audit:KH-008 a audit:PolicyCommitment ;
+    prov:wasDerivedFrom audit:Plan2019 ;
+    audit:aboutProgram audit:FederalPlan2019 ;
+    audit:assessment audit:assessment-008 ;
+    audit:metric audit:metric-008 ;
+    audit:population audit:population-008 ;
+    audit:speaker audit:Harris ;
+    audit:summary "Proposed prioritizing enforcement of protections against discrimination based on prior convictions." ;
+    audit:year "2019"^^xsd:gYear .
+
+audit:Ontology a owl:Ontology ;
+    rdfs:comment "Initial source-backed corpus; not exhaustive. Statements are represented as claims, not asserted as true world facts." .
+
+audit:aboutProgram a owl:ObjectProperty .
+
+audit:assessment a owl:ObjectProperty .
+
+audit:comparatorValue a owl:DatatypeProperty .
+
+audit:evidence a owl:ObjectProperty .
+
+audit:finding a owl:DatatypeProperty .
+
+audit:metric a owl:ObjectProperty .
+
+audit:population a owl:ObjectProperty .
+
+audit:qualifier a owl:DatatypeProperty .
+
+audit:question a owl:DatatypeProperty .
+
+audit:reportedValue a owl:DatatypeProperty .
+
+audit:source a owl:ObjectProperty .
+
+audit:sourceKind a owl:DatatypeProperty .
+
+audit:speaker a owl:ObjectProperty .
+
+audit:status a owl:ObjectProperty .
+
+audit:summary a owl:DatatypeProperty .
+
+audit:units a owl:DatatypeProperty .
+
+audit:year a owl:DatatypeProperty .
+
+audit:BOT_LA a audit:Program ;
+    rdfs:label "Back on Track Los Angeles" .
+
+audit:CA2015 a audit:Source ;
+    rdfs:seeAlso <https://oag.ca.gov/news/press-releases/attorney-general-kamala-d-harris-la-county-officials-launch-los-angeles> ;
+    audit:sourceKind "State program announcement" .
+
+audit:CA_Tracking a audit:Program ;
+    rdfs:label "California outcome tracking" .
+
+audit:Person a owl:Class .
+
+audit:ProgramDescription a owl:Class ;
+    rdfs:subClassOf audit:Claim .
+
+audit:ProgramDesignDocumented a owl:NamedIndividual .
+
+audit:ReportedNotIndependentlyVerified a owl:NamedIndividual .
+
+audit:assessment-001 a audit:Assessment ;
+    audit:evidence audit:evidence-001 ;
+    audit:question "Obtain all-enrollee outcomes, endpoint definition and follow-up." ;
+    audit:status audit:ReportedNotIndependentlyVerified .
+
+audit:assessment-002 a audit:Assessment ;
+    audit:question "Compare full costs over the same time horizon, including noncompletion." ;
+    audit:status audit:MethodologyUnresolved .
+
+audit:assessment-003 a audit:Assessment ;
+    audit:evidence audit:evidence-003 ;
+    audit:question "Determine whether participants means graduates and obtain comparison selection method." ;
+    audit:status audit:MethodologyUnresolved .
+
+audit:assessment-004 a audit:Assessment ;
+    audit:question "Obtain longitudinal wage, employment and tax data with baseline." ;
+    audit:status audit:OutcomeEvidenceNeeded .
+
+audit:assessment-005 a audit:Assessment ;
+    audit:question "Identify dated datasets, coverage, reporting frequency and missingness." ;
+    audit:status audit:OutcomeEvidenceNeeded .
+
+audit:assessment-006 a audit:Assessment ;
+    audit:evidence audit:evidence-006 ;
+    audit:question "Verify actual placements, durations and permanent housing after exit." ;
+    audit:status audit:ProgramDesignDocumented .
+
+audit:assessment-007 a audit:Assessment ;
+    audit:question "Trace proposed laws, enactment, effective dates and implementation." ;
+    audit:status audit:ProposalDocumented .
+
+audit:assessment-008 a audit:Assessment ;
+    audit:question "Trace agency authority, enforcement actions and outcomes." ;
+    audit:status audit:ProposalDocumented .
+
+audit:evidence-001 a audit:Evidence ;
+    audit:finding "Federal fact sheet repeats the program-reported graduate rate; not independent causal evidence." ;
+    audit:source audit:OJP2009 .
+
+audit:evidence-003 a audit:Evidence ;
+    audit:finding "Federal fact sheet specifies graduates, not all enrollees; preliminary selection and graduation requirements may affect comparability." ;
+    audit:source audit:OJP2009 .
+
+audit:evidence-006 a audit:Evidence ;
+    audit:finding "State announcement describes the housing provision; actual housing outcomes not established." ;
+    audit:source audit:CA2015 .
+
+audit:metric-001 a audit:Metric ;
+    rdfs:label "Reoffending rate" .
+
+audit:metric-002 a audit:Metric ;
+    rdfs:label "Cost" .
+
+audit:metric-003 a audit:Metric ;
+    rdfs:label "Reoffending rate" .
+
+audit:metric-004 a audit:Metric ;
+    rdfs:label "Economic outcome" .
+
+audit:metric-005 a audit:Metric ;
+    rdfs:label "Outcome tracking" .
+
+audit:metric-006 a audit:Metric ;
+    rdfs:label "Housing service duration" .
+
+audit:metric-007 a audit:Metric ;
+    rdfs:label "Legal eligibility" .
+
+audit:metric-008 a audit:Metric ;
+    rdfs:label "Antidiscrimination enforcement" .
+
+audit:population-001 a audit:Population ;
+    rdfs:label "SF program graduates" .
+
+audit:population-002 a audit:Population ;
+    rdfs:label "SF participants and incarcerated comparison population" .
+
+audit:population-003 a audit:Population ;
+    rdfs:label "Participants and nonparticipants as described by speaker" .
+
+audit:population-004 a audit:Population ;
+    rdfs:label "Local labor force and tax base" .
+
+audit:population-005 a audit:Population ;
+    rdfs:label "California programs" .
+
+audit:population-006 a audit:Population ;
+    rdfs:label "LA program participants" .
+
+audit:population-007 a audit:Population ;
+    rdfs:label "Formerly incarcerated people" .
+
+audit:population-008 a audit:Population ;
+    rdfs:label "People with prior convictions" .
+
+audit:Essay2007 a audit:Source ;
+    rdfs:seeAlso <https://sfbgarchive.48hills.org/sfbgarchive/2007/11/07/public-safety-back-track/> ;
+    audit:sourceKind "Harris op-ed" .
+
+audit:FederalPlan2019 a audit:Program ;
+    rdfs:label "2019 federal criminal justice plan" .
+
+audit:MethodologyUnresolved a owl:NamedIndividual .
+
+audit:OJP2009 a audit:Source ;
+    rdfs:seeAlso <https://www.ojp.gov/library/publications/back-track-problem-solving-reentry-court> ;
+    audit:sourceKind "Federal program description; repeats program-reported outcomes" .
+
+audit:OutcomeEvidenceNeeded a owl:NamedIndividual .
+
+audit:Plan2019 a audit:Source ;
+    rdfs:seeAlso <https://kamalaharris.medium.com/kamalas-plan-to-transform-the-criminal-justice-system-and-re-envision-public-safety-in-america-f83a3d739bae> ;
+    audit:sourceKind "Campaign platform" .
+
+audit:PolicyCommitment a owl:Class ;
+    rdfs:subClassOf audit:Claim .
+
+audit:ProposalDocumented a owl:NamedIndividual .
+
+audit:Claim a owl:Class .
+
+audit:Evidence a owl:Class .
+
+audit:BOT_SF a audit:Program ;
+    rdfs:label "Back on Track San Francisco" .
+
+audit:Essay2015 a audit:Source ;
+    rdfs:seeAlso <https://www.brennancenter.org/our-work/analysis-opinion/shut-revolving-door-prison> ;
+    audit:sourceKind "Harris authored essay" .
+
+audit:Program a owl:Class .
+
+audit:EmpiricalClaim a owl:Class ;
+    rdfs:subClassOf audit:Claim .
+
+audit:Source a owl:Class .
+
+audit:Assessment a owl:Class .
+
+audit:Harris a audit:Person ;
+    rdfs:label "Kamala Harris" .
+
+audit:Metric a owl:Class .
+
+audit:Population a owl:Class .
+

@@ -1,0 +1,830 @@
+{
+  "nodes": [
+    {
+      "id": "BOT_LA",
+      "role": "program",
+      "type": "Program",
+      "label": "Back on Track Los Angeles",
+      "fields": {
+        "label": "Back on Track Los Angeles"
+      },
+      "url": null
+    },
+    {
+      "id": "BOT_SF",
+      "role": "program",
+      "type": "Program",
+      "label": "Back on Track San Francisco",
+      "fields": {
+        "label": "Back on Track San Francisco"
+      },
+      "url": null
+    },
+    {
+      "id": "CA2015",
+      "role": "source",
+      "type": "Source",
+      "label": "CA2015",
+      "fields": {
+        "sourceKind": "State program announcement"
+      },
+      "url": "https://oag.ca.gov/news/press-releases/attorney-general-kamala-d-harris-la-county-officials-launch-los-angeles"
+    },
+    {
+      "id": "CA_Tracking",
+      "role": "program",
+      "type": "Program",
+      "label": "California outcome tracking",
+      "fields": {
+        "label": "California outcome tracking"
+      },
+      "url": null
+    },
+    {
+      "id": "Essay2007",
+      "role": "source",
+      "type": "Source",
+      "label": "Essay2007",
+      "fields": {
+        "sourceKind": "Harris op-ed"
+      },
+      "url": "https://sfbgarchive.48hills.org/sfbgarchive/2007/11/07/public-safety-back-track/"
+    },
+    {
+      "id": "Essay2015",
+      "role": "source",
+      "type": "Source",
+      "label": "Essay2015",
+      "fields": {
+        "sourceKind": "Harris authored essay"
+      },
+      "url": "https://www.brennancenter.org/our-work/analysis-opinion/shut-revolving-door-prison"
+    },
+    {
+      "id": "FederalPlan2019",
+      "role": "program",
+      "type": "Program",
+      "label": "2019 federal criminal justice plan",
+      "fields": {
+        "label": "2019 federal criminal justice plan"
+      },
+      "url": null
+    },
+    {
+      "id": "Harris",
+      "role": "person",
+      "type": "Person",
+      "label": "Kamala Harris",
+      "fields": {
+        "label": "Kamala Harris"
+      },
+      "url": null
+    },
+    {
+      "id": "KH-001",
+      "role": "claim",
+      "type": "EmpiricalClaim",
+      "label": "KH-001",
+      "fields": {
+        "year": "2007",
+        "summary": "Back on Track graduates had a reoffending rate below 10%.",
+        "reportedValue": "10",
+        "units": "percent",
+        "qualifier": "less than"
+      },
+      "url": null
+    },
+    {
+      "id": "KH-002",
+      "role": "claim",
+      "type": "EmpiricalClaim",
+      "label": "KH-002",
+      "fields": {
+        "year": "2007",
+        "summary": "Program cost was $5,000 per participant versus $35,000 per year for incarceration.",
+        "reportedValue": "5000",
+        "comparatorValue": "35000",
+        "units": "USD",
+        "qualifier": "program participant vs annual incarceration"
+      },
+      "url": null
+    },
+    {
+      "id": "KH-003",
+      "role": "claim",
+      "type": "EmpiricalClaim",
+      "label": "KH-003",
+      "fields": {
+        "year": "2015",
+        "summary": "Reported reoffending was 10% for participants and 54% for comparable nonparticipants.",
+        "reportedValue": "10",
+        "comparatorValue": "54",
+        "units": "percent",
+        "qualifier": "reported comparison"
+      },
+      "url": null
+    },
+    {
+      "id": "KH-004",
+      "role": "claim",
+      "type": "EmpiricalClaim",
+      "label": "KH-004",
+      "fields": {
+        "year": "2015",
+        "summary": "Program expanded the local labor force and tax base."
+      },
+      "url": null
+    },
+    {
+      "id": "KH-005",
+      "role": "claim",
+      "type": "EmpiricalClaim",
+      "label": "KH-005",
+      "fields": {
+        "year": "2015",
+        "summary": "California tracked recidivism, educational attainment and employment outcomes."
+      },
+      "url": null
+    },
+    {
+      "id": "KH-006",
+      "role": "claim",
+      "type": "ProgramDescription",
+      "label": "KH-006",
+      "fields": {
+        "year": "2015",
+        "summary": "Back on Track LA provided transitional housing for up to 120 days.",
+        "reportedValue": "120",
+        "units": "days",
+        "qualifier": "maximum"
+      },
+      "url": null
+    },
+    {
+      "id": "KH-007",
+      "role": "claim",
+      "type": "PolicyCommitment",
+      "label": "KH-007",
+      "fields": {
+        "year": "2019",
+        "summary": "Proposed removal of federal restrictions on housing, education and professional licensing for formerly incarcerated individuals."
+      },
+      "url": null
+    },
+    {
+      "id": "KH-008",
+      "role": "claim",
+      "type": "PolicyCommitment",
+      "label": "KH-008",
+      "fields": {
+        "year": "2019",
+        "summary": "Proposed prioritizing enforcement of protections against discrimination based on prior convictions."
+      },
+      "url": null
+    },
+    {
+      "id": "MethodologyUnresolved",
+      "role": "status",
+      "type": "NamedIndividual",
+      "label": "MethodologyUnresolved",
+      "fields": {},
+      "url": null
+    },
+    {
+      "id": "OJP2009",
+      "role": "source",
+      "type": "Source",
+      "label": "OJP2009",
+      "fields": {
+        "sourceKind": "Federal program description; repeats program-reported outcomes"
+      },
+      "url": "https://www.ojp.gov/library/publications/back-track-problem-solving-reentry-court"
+    },
+    {
+      "id": "OutcomeEvidenceNeeded",
+      "role": "status",
+      "type": "NamedIndividual",
+      "label": "OutcomeEvidenceNeeded",
+      "fields": {},
+      "url": null
+    },
+    {
+      "id": "Plan2019",
+      "role": "source",
+      "type": "Source",
+      "label": "Plan2019",
+      "fields": {
+        "sourceKind": "Campaign platform"
+      },
+      "url": "https://kamalaharris.medium.com/kamalas-plan-to-transform-the-criminal-justice-system-and-re-envision-public-safety-in-america-f83a3d739bae"
+    },
+    {
+      "id": "ProgramDesignDocumented",
+      "role": "status",
+      "type": "NamedIndividual",
+      "label": "ProgramDesignDocumented",
+      "fields": {},
+      "url": null
+    },
+    {
+      "id": "ProposalDocumented",
+      "role": "status",
+      "type": "NamedIndividual",
+      "label": "ProposalDocumented",
+      "fields": {},
+      "url": null
+    },
+    {
+      "id": "ReportedNotIndependentlyVerified",
+      "role": "status",
+      "type": "NamedIndividual",
+      "label": "ReportedNotIndependentlyVerified",
+      "fields": {},
+      "url": null
+    },
+    {
+      "id": "assessment-001",
+      "role": "assessment",
+      "type": "Assessment",
+      "label": "assessment-001",
+      "fields": {
+        "question": "Obtain all-enrollee outcomes, endpoint definition and follow-up."
+      },
+      "url": null
+    },
+    {
+      "id": "assessment-002",
+      "role": "assessment",
+      "type": "Assessment",
+      "label": "assessment-002",
+      "fields": {
+        "question": "Compare full costs over the same time horizon, including noncompletion."
+      },
+      "url": null
+    },
+    {
+      "id": "assessment-003",
+      "role": "assessment",
+      "type": "Assessment",
+      "label": "assessment-003",
+      "fields": {
+        "question": "Determine whether participants means graduates and obtain comparison selection method."
+      },
+      "url": null
+    },
+    {
+      "id": "assessment-004",
+      "role": "assessment",
+      "type": "Assessment",
+      "label": "assessment-004",
+      "fields": {
+        "question": "Obtain longitudinal wage, employment and tax data with baseline."
+      },
+      "url": null
+    },
+    {
+      "id": "assessment-005",
+      "role": "assessment",
+      "type": "Assessment",
+      "label": "assessment-005",
+      "fields": {
+        "question": "Identify dated datasets, coverage, reporting frequency and missingness."
+      },
+      "url": null
+    },
+    {
+      "id": "assessment-006",
+      "role": "assessment",
+      "type": "Assessment",
+      "label": "assessment-006",
+      "fields": {
+        "question": "Verify actual placements, durations and permanent housing after exit."
+      },
+      "url": null
+    },
+    {
+      "id": "assessment-007",
+      "role": "assessment",
+      "type": "Assessment",
+      "label": "assessment-007",
+      "fields": {
+        "question": "Trace proposed laws, enactment, effective dates and implementation."
+      },
+      "url": null
+    },
+    {
+      "id": "assessment-008",
+      "role": "assessment",
+      "type": "Assessment",
+      "label": "assessment-008",
+      "fields": {
+        "question": "Trace agency authority, enforcement actions and outcomes."
+      },
+      "url": null
+    },
+    {
+      "id": "evidence-001",
+      "role": "evidence",
+      "type": "Evidence",
+      "label": "evidence-001",
+      "fields": {
+        "finding": "Federal fact sheet repeats the program-reported graduate rate; not independent causal evidence."
+      },
+      "url": null
+    },
+    {
+      "id": "evidence-003",
+      "role": "evidence",
+      "type": "Evidence",
+      "label": "evidence-003",
+      "fields": {
+        "finding": "Federal fact sheet specifies graduates, not all enrollees; preliminary selection and graduation requirements may affect comparability."
+      },
+      "url": null
+    },
+    {
+      "id": "evidence-006",
+      "role": "evidence",
+      "type": "Evidence",
+      "label": "evidence-006",
+      "fields": {
+        "finding": "State announcement describes the housing provision; actual housing outcomes not established."
+      },
+      "url": null
+    },
+    {
+      "id": "metric-001",
+      "role": "metric",
+      "type": "Metric",
+      "label": "Reoffending rate",
+      "fields": {
+        "label": "Reoffending rate"
+      },
+      "url": null
+    },
+    {
+      "id": "metric-002",
+      "role": "metric",
+      "type": "Metric",
+      "label": "Cost",
+      "fields": {
+        "label": "Cost"
+      },
+      "url": null
+    },
+    {
+      "id": "metric-003",
+      "role": "metric",
+      "type": "Metric",
+      "label": "Reoffending rate",
+      "fields": {
+        "label": "Reoffending rate"
+      },
+      "url": null
+    },
+    {
+      "id": "metric-004",
+      "role": "metric",
+      "type": "Metric",
+      "label": "Economic outcome",
+      "fields": {
+        "label": "Economic outcome"
+      },
+      "url": null
+    },
+    {
+      "id": "metric-005",
+      "role": "metric",
+      "type": "Metric",
+      "label": "Outcome tracking",
+      "fields": {
+        "label": "Outcome tracking"
+      },
+      "url": null
+    },
+    {
+      "id": "metric-006",
+      "role": "metric",
+      "type": "Metric",
+      "label": "Housing service duration",
+      "fields": {
+        "label": "Housing service duration"
+      },
+      "url": null
+    },
+    {
+      "id": "metric-007",
+      "role": "metric",
+      "type": "Metric",
+      "label": "Legal eligibility",
+      "fields": {
+        "label": "Legal eligibility"
+      },
+      "url": null
+    },
+    {
+      "id": "metric-008",
+      "role": "metric",
+      "type": "Metric",
+      "label": "Antidiscrimination enforcement",
+      "fields": {
+        "label": "Antidiscrimination enforcement"
+      },
+      "url": null
+    },
+    {
+      "id": "population-001",
+      "role": "population",
+      "type": "Population",
+      "label": "SF program graduates",
+      "fields": {
+        "label": "SF program graduates"
+      },
+      "url": null
+    },
+    {
+      "id": "population-002",
+      "role": "population",
+      "type": "Population",
+      "label": "SF participants and incarcerated comparison population",
+      "fields": {
+        "label": "SF participants and incarcerated comparison population"
+      },
+      "url": null
+    },
+    {
+      "id": "population-003",
+      "role": "population",
+      "type": "Population",
+      "label": "Participants and nonparticipants as described by speaker",
+      "fields": {
+        "label": "Participants and nonparticipants as described by speaker"
+      },
+      "url": null
+    },
+    {
+      "id": "population-004",
+      "role": "population",
+      "type": "Population",
+      "label": "Local labor force and tax base",
+      "fields": {
+        "label": "Local labor force and tax base"
+      },
+      "url": null
+    },
+    {
+      "id": "population-005",
+      "role": "population",
+      "type": "Population",
+      "label": "California programs",
+      "fields": {
+        "label": "California programs"
+      },
+      "url": null
+    },
+    {
+      "id": "population-006",
+      "role": "population",
+      "type": "Population",
+      "label": "LA program participants",
+      "fields": {
+        "label": "LA program participants"
+      },
+      "url": null
+    },
+    {
+      "id": "population-007",
+      "role": "population",
+      "type": "Population",
+      "label": "Formerly incarcerated people",
+      "fields": {
+        "label": "Formerly incarcerated people"
+      },
+      "url": null
+    },
+    {
+      "id": "population-008",
+      "role": "population",
+      "type": "Population",
+      "label": "People with prior convictions",
+      "fields": {
+        "label": "People with prior convictions"
+      },
+      "url": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "KH-001",
+      "target": "Essay2007",
+      "rel": "wasDerivedFrom"
+    },
+    {
+      "source": "KH-001",
+      "target": "BOT_SF",
+      "rel": "aboutProgram"
+    },
+    {
+      "source": "KH-001",
+      "target": "assessment-001",
+      "rel": "assessment"
+    },
+    {
+      "source": "KH-001",
+      "target": "metric-001",
+      "rel": "metric"
+    },
+    {
+      "source": "KH-001",
+      "target": "population-001",
+      "rel": "population"
+    },
+    {
+      "source": "KH-001",
+      "target": "Harris",
+      "rel": "speaker"
+    },
+    {
+      "source": "KH-002",
+      "target": "Essay2007",
+      "rel": "wasDerivedFrom"
+    },
+    {
+      "source": "KH-002",
+      "target": "BOT_SF",
+      "rel": "aboutProgram"
+    },
+    {
+      "source": "KH-002",
+      "target": "assessment-002",
+      "rel": "assessment"
+    },
+    {
+      "source": "KH-002",
+      "target": "metric-002",
+      "rel": "metric"
+    },
+    {
+      "source": "KH-002",
+      "target": "population-002",
+      "rel": "population"
+    },
+    {
+      "source": "KH-002",
+      "target": "Harris",
+      "rel": "speaker"
+    },
+    {
+      "source": "KH-003",
+      "target": "Essay2015",
+      "rel": "wasDerivedFrom"
+    },
+    {
+      "source": "KH-003",
+      "target": "BOT_SF",
+      "rel": "aboutProgram"
+    },
+    {
+      "source": "KH-003",
+      "target": "assessment-003",
+      "rel": "assessment"
+    },
+    {
+      "source": "KH-003",
+      "target": "metric-003",
+      "rel": "metric"
+    },
+    {
+      "source": "KH-003",
+      "target": "population-003",
+      "rel": "population"
+    },
+    {
+      "source": "KH-003",
+      "target": "Harris",
+      "rel": "speaker"
+    },
+    {
+      "source": "KH-004",
+      "target": "Essay2015",
+      "rel": "wasDerivedFrom"
+    },
+    {
+      "source": "KH-004",
+      "target": "BOT_SF",
+      "rel": "aboutProgram"
+    },
+    {
+      "source": "KH-004",
+      "target": "assessment-004",
+      "rel": "assessment"
+    },
+    {
+      "source": "KH-004",
+      "target": "metric-004",
+      "rel": "metric"
+    },
+    {
+      "source": "KH-004",
+      "target": "population-004",
+      "rel": "population"
+    },
+    {
+      "source": "KH-004",
+      "target": "Harris",
+      "rel": "speaker"
+    },
+    {
+      "source": "KH-005",
+      "target": "Essay2015",
+      "rel": "wasDerivedFrom"
+    },
+    {
+      "source": "KH-005",
+      "target": "CA_Tracking",
+      "rel": "aboutProgram"
+    },
+    {
+      "source": "KH-005",
+      "target": "assessment-005",
+      "rel": "assessment"
+    },
+    {
+      "source": "KH-005",
+      "target": "metric-005",
+      "rel": "metric"
+    },
+    {
+      "source": "KH-005",
+      "target": "population-005",
+      "rel": "population"
+    },
+    {
+      "source": "KH-005",
+      "target": "Harris",
+      "rel": "speaker"
+    },
+    {
+      "source": "KH-006",
+      "target": "Essay2015",
+      "rel": "wasDerivedFrom"
+    },
+    {
+      "source": "KH-006",
+      "target": "BOT_LA",
+      "rel": "aboutProgram"
+    },
+    {
+      "source": "KH-006",
+      "target": "assessment-006",
+      "rel": "assessment"
+    },
+    {
+      "source": "KH-006",
+      "target": "metric-006",
+      "rel": "metric"
+    },
+    {
+      "source": "KH-006",
+      "target": "population-006",
+      "rel": "population"
+    },
+    {
+      "source": "KH-006",
+      "target": "Harris",
+      "rel": "speaker"
+    },
+    {
+      "source": "KH-007",
+      "target": "Plan2019",
+      "rel": "wasDerivedFrom"
+    },
+    {
+      "source": "KH-007",
+      "target": "FederalPlan2019",
+      "rel": "aboutProgram"
+    },
+    {
+      "source": "KH-007",
+      "target": "assessment-007",
+      "rel": "assessment"
+    },
+    {
+      "source": "KH-007",
+      "target": "metric-007",
+      "rel": "metric"
+    },
+    {
+      "source": "KH-007",
+      "target": "population-007",
+      "rel": "population"
+    },
+    {
+      "source": "KH-007",
+      "target": "Harris",
+      "rel": "speaker"
+    },
+    {
+      "source": "KH-008",
+      "target": "Plan2019",
+      "rel": "wasDerivedFrom"
+    },
+    {
+      "source": "KH-008",
+      "target": "FederalPlan2019",
+      "rel": "aboutProgram"
+    },
+    {
+      "source": "KH-008",
+      "target": "assessment-008",
+      "rel": "assessment"
+    },
+    {
+      "source": "KH-008",
+      "target": "metric-008",
+      "rel": "metric"
+    },
+    {
+      "source": "KH-008",
+      "target": "population-008",
+      "rel": "population"
+    },
+    {
+      "source": "KH-008",
+      "target": "Harris",
+      "rel": "speaker"
+    },
+    {
+      "source": "assessment-001",
+      "target": "evidence-001",
+      "rel": "evidence"
+    },
+    {
+      "source": "assessment-001",
+      "target": "ReportedNotIndependentlyVerified",
+      "rel": "status"
+    },
+    {
+      "source": "assessment-002",
+      "target": "MethodologyUnresolved",
+      "rel": "status"
+    },
+    {
+      "source": "assessment-003",
+      "target": "evidence-003",
+      "rel": "evidence"
+    },
+    {
+      "source": "assessment-003",
+      "target": "MethodologyUnresolved",
+      "rel": "status"
+    },
+    {
+      "source": "assessment-004",
+      "target": "OutcomeEvidenceNeeded",
+      "rel": "status"
+    },
+    {
+      "source": "assessment-005",
+      "target": "OutcomeEvidenceNeeded",
+      "rel": "status"
+    },
+    {
+      "source": "assessment-006",
+      "target": "evidence-006",
+      "rel": "evidence"
+    },
+    {
+      "source": "assessment-006",
+      "target": "ProgramDesignDocumented",
+      "rel": "status"
+    },
+    {
+      "source": "assessment-007",
+      "target": "ProposalDocumented",
+      "rel": "status"
+    },
+    {
+      "source": "assessment-008",
+      "target": "ProposalDocumented",
+      "rel": "status"
+    },
+    {
+      "source": "evidence-001",
+      "target": "OJP2009",
+      "rel": "source"
+    },
+    {
+      "source": "evidence-003",
+      "target": "OJP2009",
+      "rel": "source"
+    },
+    {
+      "source": "evidence-006",
+      "target": "CA2015",
+      "rel": "source"
+    }
+  ],
+  "triples": 217,
+  "sha256": "b093e279db6dd3e029781a56177e228e48d1c9ba25c1fd8f89aac749c26df4d5"
+}
